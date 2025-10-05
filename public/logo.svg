@@ -1,0 +1,40 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular background with gradient -->
+  <circle cx="100" cy="100" r="95" fill="url(#gradient)" stroke="#d4af37" stroke-width="3"/>
+
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fdf4f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8e8ef;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Stylized paw print in rose gold -->
+  <g transform="translate(100, 85)">
+    <!-- Main pad -->
+    <ellipse cx="0" cy="15" rx="18" ry="22" fill="#c9809e"/>
+
+    <!-- Toe pads -->
+    <ellipse cx="-15" cy="-8" rx="10" ry="14" fill="#c9809e" transform="rotate(-20 -15 -8)"/>
+    <ellipse cx="-5" cy="-15" rx="10" ry="14" fill="#c9809e" transform="rotate(-5 -5 -15)"/>
+    <ellipse cx="5" cy="-15" rx="10" ry="14" fill="#c9809e" transform="rotate(5 5 -15)"/>
+    <ellipse cx="15" cy="-8" rx="10" ry="14" fill="#c9809e" transform="rotate(20 15 -8)"/>
+  </g>
+
+  <!-- Crown accent above paw -->
+  <g transform="translate(100, 45)">
+    <path d="M -8 0 L -5 -8 L 0 -4 L 5 -8 L 8 0 Z" fill="#d4af37"/>
+    <circle cx="-5" cy="-8" r="2" fill="#d4af37"/>
+    <circle cx="0" cy="-4" r="2.5" fill="#d4af37"/>
+    <circle cx="5" cy="-8" r="2" fill="#d4af37"/>
+  </g>
+
+  <!-- Text -->
+  <text x="100" y="145" font-family="'Georgia', serif" font-size="22" font-weight="600" fill="#c9809e" text-anchor="middle" letter-spacing="1">
+    Priscilla's
+  </text>
+  <text x="100" y="167" font-family="'Georgia', serif" font-size="14" font-weight="400" fill="#8b6f7d" text-anchor="middle" letter-spacing="2">
+    PREMIUM PET CARE
+  </text>
+</svg>
